@@ -1,0 +1,23 @@
+============================================================
+              ALL EMPLOYEES REPORT
+   Generated On : 27-06-2026  21:16:40
+============================================================
+
+ID      NAME                DEPARTMENT          SALARY
+------------------------------------------------------------
+1       Saniya Parihar      IT                  50000.00
+2       Rohit Deshmukh      IT                  50000.00
+4       Yogesh Parihar      Medical             40000.00
+6       Riya Yadav          Medical             550000.00
+7       Vanshika Upadhaya   IT                  40000.00
+8       Soumya Singh        Business Development460000.00
+9       Jiya                IT                  340000.00
+10      Ashwini             Business Development440000.00
+12      Khadija Farhat      Business Development430000.00
+15      Priyanka Pawar      Lab Assistant       32000.00
+17      Manish              Lab Technician      45000.00
+18      Stanza Joi          IT                  50000.00
+
+------------------------------------------------------------
+Total Employees : 12
+============================================================
